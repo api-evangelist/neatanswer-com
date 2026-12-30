@@ -72,15 +72,91 @@ NeatAnswer provides a suite of online calculators, converters, and AI tools that
 
 Everything profiled for NeatAnswer is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/neatanswer-com/](https://apis.io/providers/neatanswer-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (2)
+
+- [NeatAnswer Calc API](https://apis.io/apis/neatanswer-com/neatanswer-com-calc-api/) — The Calc API from NeatAnswer, for calc.
+- [NeatAnswer Facts API](https://apis.io/apis/neatanswer-com/neatanswer-com-facts-api/) — The Facts API from NeatAnswer, for facts.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [NeatAnswer Agentic Access](https://apis.io/agentic-access/neatanswer-com/neatanswer-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [NeatAnswer API Rules](https://apis.io/rules/neatanswer-com/neatanswer-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [NeatAnswer Domain Security](https://apis.io/security/neatanswer-com/neatanswer-com-domain-security/)
+- [NeatAnswer Vulnerability Disclosure](https://apis.io/security/neatanswer-com/neatanswer-com-vulnerability-disclosure/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://neatanswer.com/)
+- [Documentation](https://neatanswer.com/en/guides/)
+- [API reference](https://neatanswer.com/llms.txt)
+- [Terms of service](https://neatanswer.com/en/terms/)
+- [Privacy policy](https://neatanswer.com/en/privacy/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/neatanswer-com/](https://apis.io/providers/neatanswer-com/).
+**Kin Score 35.3** — thin · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 44.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 17.0 |
+
+**Agent readiness 24.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/neatanswer-com/](https://apis.io/providers/neatanswer-com/).
 
 ## How this profile is made
 
